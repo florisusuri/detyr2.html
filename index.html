@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dentists Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div>
+            <h2>Dentists Management</h2>
+            <p>Manage your dental professionals</p>
+        </div>
+        <button class="add-btn" onclick="addDentist()">+ Add New Dentist</button>
+    </div>
+
+    <div class="alert">✔ Dentist created successfully</div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Image</th>
+                <th>Name</th>
+                <th>Specialization</th>
+                <th>Experience</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="dentistTable">
+            <tr>
+                <td><div class="avatar">Z</div></td>
+                <td>Zain Dindal</td>
+                <td><span class="tag">Root canal specialist</span></td>
+                <td>1976 years</td>
+                <td>
+                    <button class="icon-btn">✏️</button>
+                    <button class="icon-btn" onclick="deleteRow(this)">🗑️</button>
+                </td>
+            </tr>
+            <tr>
+                <td><div class="avatar">E</div></td>
+                <td>Emma Green</td>
+                <td><span class="tag">Orthodontic expert</span></td>
+                <td>2002 years</td>
+                <td>
+                    <button class="icon-btn">✏️</button>
+                    <button class="icon-btn" onclick="deleteRow(this)">🗑️</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
